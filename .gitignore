@@ -1,0 +1,34 @@
+# === Flutter ===
+Frontend/**/build/
+Frontend/**/.dart_tool/
+Frontend/**/.flutter-plugins
+Frontend/**/.flutter-plugins-dependencies
+Frontend/**/.packages
+Frontend/**/.pub-cache/
+
+# Android
+Frontend/**/android/.gradle/
+Frontend/**/android/app/build/
+Frontend/**/android/key.properties
+
+# iOS
+Frontend/**/ios/Pods/
+Frontend/**/ios/.symlinks/
+Frontend/**/ios/Flutter/Flutter.framework
+Frontend/**/ios/Flutter/App.framework
+Frontend/**/ios/Flutter/Flutter.podspec
+Frontend/**/ios/Flutter/Generated.xcconfig
+
+# Node
+Backend/node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
